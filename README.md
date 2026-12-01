@@ -8,13 +8,15 @@ Signed Android builds of Meedle. Source code is private and not published here.
 
 1. Download `Meedle-release.apk`.
 2. Allow installs from this source when Android asks.
-3. Install. Android 12 or newer is required.
+3. Install.
+
+Supports Android 8 through Android 17. Includes 16 KB page-size support for newer devices.
 
 ## Verify
 
-Build 10 APK SHA-256:
+Build 11 APK SHA-256:
 
-`7DBAEE830825B15CA4EA7D259D75CC45E66D6800E23399DABD3A07246CE8C829`
+`C72A0D037B405DA27C5D2613607C2302A5DD4F95F21C1FBC5D9F63CFF6760E53`
 
 Signing certificate SHA-256:
 
