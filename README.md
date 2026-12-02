@@ -16,12 +16,13 @@ Builds from build 15 onward check this repository for updates and require the la
 
 ## Verify
 
-Build 15 APK SHA-256:
+Build 16 APK SHA-256:
 
-`A4AC49D184F3598F4D09C1A8D648E60988A4A5A1F6DA7D21E29A59D015A985A3`
+`152B94843A2C01BE834CC4B9703B148DDAE5CCFA18D533C1EA7D34F2D2A1B5C8`
 
 Signing certificate SHA-256:
 
 `f9fcc5720efa461539b5eebc336aeb918379457c30cd39ae9bca847420e2cb32`
 
 Install only builds signed with that certificate.
+
